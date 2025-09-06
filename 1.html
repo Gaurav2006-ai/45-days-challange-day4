@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Skill Tracker</title>
+  <link rel="stylesheet" href="2.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Skill Tracker</h1>
+    <div class="form">
+      <input type="text" id="skill" placeholder="Skill name" />
+      <select id="proficiency">
+        <option value="">Proficiency</option>
+        <option value="Beginner">Beginner</option>
+        <option value="Intermediate">Intermediate</option>
+        <option value="Expert">Expert</option>
+      </select>
+      <input type="number" id="experience" placeholder="Experience (years)" min="0" />
+      <button onclick="addSkill()">Add Skill</button>
+      <button onclick="resetForm()">Reset</button>
+    </div>
+    <div id="skillList"></div>
+  </div>
+
+  <script src="3.js"></script>
+</body>
+</html>
